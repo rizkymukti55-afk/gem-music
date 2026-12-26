@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071321"><title>GEM MUSIC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">G</span><span>GEM<span class="blue">MUSIC</span><small>YOUR SOUND. YOUR WORLD.</small></span></a><div class="top-actions"><button id="settingsBtn" class="icon-btn" title="Pengaturan">⚙</button><div class="avatar">GM</div></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow"><i></i> MUSIC FOR EVERY MOMENT</div><h1>Temukan suara<br><span>yang kamu suka.</span></h1><p>Jelajahi musik independen, temukan rilisan baru, dan putar favoritmu.</p><a href="#discover" class="primary-btn">Jelajahi musik <b>↗</b></a></div><div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="disc"><div class="disc-center">G</div></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+<section class="search-wrap" id="discover"><div><span class="section-kicker">LIBRARY</span><h2>Jelajahi katalog</h2></div><form id="searchForm"><span>⌕</span><input id="searchInput" placeholder="Cari judul lagu atau artis..." autocomplete="off"><button> Cari </button></form></section>
+<div class="chips" id="chips"><button class="chip active" data-tag="popular">Pilihan</button><button class="chip" data-tag="rock">Rock</button><button class="chip" data-tag="pop">Pop</button><button class="chip" data-tag="electronic">Electronic</button><button class="chip" data-tag="jazz">Jazz</button><button class="chip" data-tag="chill">Chill</button></div>
+<section class="catalog-head"><div><h3 id="catalogTitle">Pilihan untukmu</h3><p id="catalogSub">Musik dari katalog Jamendo</p></div><span class="source-pill">JAMENDO CATALOG</span></section>
+<div id="status" class="status">Tambahkan Jamendo Client ID di pengaturan untuk memuat katalog musik.</div>
+<div id="tracks" class="tracks"></div>
+<section class="info-panel"><div class="info-icon">♫</div><div><b>Katalog musik yang terus berkembang</b><p>GEM MUSIC mengambil metadata dan audio dari layanan musik yang mengizinkan streaming. Ketersediaan lagu mengikuti katalog dan lisensi penyedia.</p></div></section>
+</main>
+<footer>© 2026 GEM MUSIC <span>Made for music discovery</span></footer>
+</div>
+<div class="player" id="player"><div class="now"><div class="cover" id="nowCover">♫</div><div><b id="nowTitle">Belum ada lagu diputar</b><small id="nowArtist">Pilih lagu dari katalog</small></div></div><div class="controls"><div class="control-buttons"><button id="prevBtn">⏮</button><button id="playBtn" class="play">▶</button><button id="nextBtn">⏭</button></div><div class="progress-line"><span id="currentTime">0:00</span><input id="progress" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div></div><button id="volumeBtn" class="volume">🔊</button><audio id="audio"></audio></div>
+<div class="modal-backdrop" id="settingsModal"><div class="modal"><button class="close" id="closeSettings">×</button><span class="section-kicker">CONFIGURATION</span><h2>Pengaturan katalog</h2><p>Masukkan Jamendo Client ID milikmu untuk mengaktifkan pencarian dan streaming katalog.</p><label>Jamendo Client ID</label><input id="clientId" placeholder="Masukkan Client ID"><p class="hint">Buat aplikasi dan dapatkan Client ID melalui developer.jamendo.com. Ikuti ketentuan API dan lisensi setiap lagu.</p><button id="saveSettings" class="primary-btn wide">Simpan pengaturan</button></div></div>
+<script src="app.js"></script>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</body></html>
